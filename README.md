@@ -28,7 +28,7 @@ Lets you download results as individual Excel files or a single ZIP
 🖥️ Demo
 
 👉 Live App on Streamlit Community Cloud
- (replace with your link)
+    **https://merge-it.streamlit.app/**
 
 📖 How to Use
 
